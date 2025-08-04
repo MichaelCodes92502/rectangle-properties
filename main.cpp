@@ -15,11 +15,9 @@ int main() {
     return 0;
 }
 
-/**
- * This controls the overall flow of the program.
- * Asks the user for rectangle dimensions then
- * calculates properties, and displays results until the user chooses to quit.
- */
+// This controls the overall flow of the program.Asks the user for rectangle dimensions then calculates properties, and displays results until the user chooses to quit.
+ 
+
 
 void mainProgram() {
     char response;

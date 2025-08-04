@@ -15,10 +15,9 @@ int main() {
     return 0;
 }
 
-//
- This controls the overall flow of the program.
- Asks  the user for rectangle dimensions then
- calculates properties, and displays results until the user chooses to quit.
+// This controls the overall flow of the program.Asks the user for rectangle dimensions then calculates properties, and displays results until the user chooses to quit.
+ 
+
 
 void mainProgram() {
     char response;
@@ -50,10 +49,12 @@ void mainProgram() {
 }
 
 
- //  asks the user to enter the length and width of a rectangle.
- Then validates that both are positive numbers (> 0). (as this is a requirement)
-
-// param length Reference variable to store the validated length then the width Reference variable to store the validated width.
+ /**
+ * Asks the user to enter the length and width of a rectangle.
+ * Then validates that both are positive numbers (> 0). (as this is a requirement)
+ * @param length Reference variable to store the validated length
+ * @param width Reference variable to store the validated width.
+ */
 
 void getLength_Width(double& length, double& width) {
     while (true) {
@@ -80,7 +81,8 @@ void getLength_Width(double& length, double& width) {
     }
 }
 
-// here this Calculates the perimeter of a rectangle.
+/**
+ * Calculates the perimeter of a rectangle.
  * 
  * @param length The length of the rectangle.
  * @param width The width of the rectangle.
@@ -92,7 +94,7 @@ double calcPerimeter(double length, double width) {
     return 2 * (length + width);
 }
 
-// this is for area of the rectangle
+/**
  * Calculates the area of a rectangle.
  * 
  * @param length The length of the rectangle.
@@ -105,9 +107,8 @@ double calcArea(double length, double width) {
     return length * width;
 }
 
-// and then this is the final print for our program  as it
- Displays the perimeter and area of the rectangle.
-
+/**
+ * Displays the perimeter and area of the rectangle.
  */
 void displayProperties(double perimeter, double area) {
     std::cout << "Perimeter of the rectangle: " << perimeter << "\n";
